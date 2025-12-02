@@ -1,0 +1,114 @@
+/* ======== CONFIGURAÇÕES GERAIS ======== */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0d0d0d;
+    color: #e0e0e0;
+    scroll-behavior: smooth;
+}
+
+h1, h2 {
+    color: #00bfff;
+    text-shadow: 0 0 10px #0088ff;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* ======== HEADER ======== */
+
+header {
+    background: #111;
+    padding: 25px 0;
+    text-align: center;
+    border-bottom: 2px solid #00bfff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 0;
+    margin-top: 15px;
+}
+
+nav a {
+    color: #e0e0e0;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    color: #00bfff;
+    text-shadow: 0 0 10px #00aaff;
+    border-bottom: 2px solid #00bfff;
+}
+
+/* ======== SESSÕES ======== */
+
+.secao {
+    text-align: center;
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.secao h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.sec-img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 0 15px #0077cc;
+    transition: transform .3s;
+}
+
+.sec-img:hover {
+    transform: scale(1.03);
+}
+
+/* ======== FOOTER ======== */
+
+footer {
+    background: #111;
+    padding: 35px;
+    text-align: center;
+    border-top: 2px solid #00bfff;
+}
+
+footer a {
+    font-weight: bold;
+    color: #00bfff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #66d0ff;
+    text-shadow: 0 0 10px #00aaff;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .secao {
+        padding: 40px 15px;
+    }
+}
